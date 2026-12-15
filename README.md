@@ -21,7 +21,7 @@ GSM / SMS / WA  →  MD ENGINE GATEWAY  →  REST API LAYER  →  PROVIDER / BAN
 
 | | | | |
 |---|---|---|---|
-| **15+** years building & maintaining production systems | **8** languages across backend, desktop & mobile | **4** integration protocols — GSM, XMPP, HTTP, WebSocket | **100s** of users supported on live gateway infrastructure |
+| **15+** years building & maintaining production systems | **9** languages across backend, desktop & mobile | **4** integration protocols — GSM, XMPP, HTTP, WebSocket | **100s** of users supported on live gateway infrastructure |
 
 ---
 
